@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Inicial: Rutas y controladores CRUD de usuarios"
+git branch -M main
+git remote add origin https://github.com/natiala110824/mi-backend-usuarios.git
+git push -u origin main
